@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "source": "Cookie Run: Kingdom Wiki (Fandom), CC BY-SA 3.0",
   "cookies": [
     {
@@ -1876,6 +1876,153 @@
               "ATK",
               "CRIT",
               "COOLDOWN"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bouchael",
+      "name": "Bouchéael Cookie",
+      "title": "Legendary Support · Rear",
+      "rarity": "LEGENDARY",
+      "class": "SUPPORT",
+      "position": "REAR",
+      "elements": [
+        "LIGHT"
+      ],
+      "palette": [
+        "#DFE689",
+        "#78D160"
+      ],
+      "imageUrl": "https://static.wikia.nocookie.net/cookierunkingdom/images/0/00/Crk_illustration_bouch%C3%A9ael.png/revision/latest/scale-to-width-down/400?cb=20261119181435",
+      "wikiUrl": "https://cookierunkingdom.fandom.com/wiki/Bouch%C3%A9ael_Cookie",
+      "skill": {
+        "name": "Shadowless Sanctuary",
+        "cooldown": 14,
+        "description": "Support-class skill (Light element). Open the wiki page for the full in-game description and level scaling."
+      },
+      "magicCandy": {
+        "kind": "NONE",
+        "priority": "SKIP",
+        "summary": "",
+        "effects": [],
+        "ingredients": []
+      },
+      "builds": [
+        {
+          "mode": "ARENA",
+          "title": "Arena: 5× Swift Chocolate",
+          "summary": "Wiki-recommended sets: Swift Chocolate.",
+          "toppings": [
+            {
+              "type": "SWIFT_CHOCOLATE",
+              "count": 5
+            }
+          ],
+          "tart": {
+            "name": "Chocolate Tart",
+            "stat": "COOLDOWN"
+          },
+          "substats": [
+            {
+              "stat": "COOLDOWN",
+              "min": 25,
+              "priority": 1,
+              "max": 29.5
+            },
+            {
+              "stat": "DMG_RESIST",
+              "min": 20,
+              "priority": 2
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "LIGHT",
+            "attunements": [
+              "COOLDOWN",
+              "DMG_RESIST"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        },
+        {
+          "mode": "WORLD_EXPLORATION",
+          "title": "World Exploration",
+          "summary": "Comfortable sustain for farming stages.",
+          "toppings": [
+            {
+              "type": "SWIFT_CHOCOLATE",
+              "count": 5
+            }
+          ],
+          "tart": {
+            "name": "Chocolate Tart",
+            "stat": "COOLDOWN"
+          },
+          "substats": [
+            {
+              "stat": "COOLDOWN",
+              "min": 15,
+              "priority": 1
+            },
+            {
+              "stat": "DMG_RESIST",
+              "min": 15,
+              "priority": 2
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "LIGHT",
+            "attunements": [
+              "COOLDOWN",
+              "DMG_RESIST"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        },
+        {
+          "mode": "GUILD_BOSS",
+          "title": "Guild Boss",
+          "summary": "Maximise skill uptime to keep buffs/heals rolling.",
+          "toppings": [
+            {
+              "type": "SWIFT_CHOCOLATE",
+              "count": 5
+            }
+          ],
+          "tart": {
+            "name": "Chocolate Tart",
+            "stat": "COOLDOWN"
+          },
+          "substats": [
+            {
+              "stat": "COOLDOWN",
+              "min": 20,
+              "priority": 1,
+              "max": 25
+            },
+            {
+              "stat": "DMG_RESIST",
+              "min": 10,
+              "priority": 2
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "LIGHT",
+            "attunements": [
+              "COOLDOWN",
+              "DMG_RESIST"
             ]
           },
           "notes": [
@@ -25895,6 +26042,175 @@
           "beascuit": {
             "grade": "LEGENDARY",
             "element": null,
+            "attunements": [
+              "ATK",
+              "CRIT",
+              "COOLDOWN"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traffic_candy",
+      "name": "Traffic Candy Cookie",
+      "title": "Epic Charge · Front",
+      "rarity": "EPIC",
+      "class": "CHARGE",
+      "position": "FRONT",
+      "elements": [
+        "STEEL"
+      ],
+      "palette": [
+        "#89D3E6",
+        "#6069D1"
+      ],
+      "imageUrl": "https://static.wikia.nocookie.net/cookierunkingdom/images/3/30/Crk_illustration_traffic_candy.png/revision/latest/scale-to-width-down/400?cb=20261119212750",
+      "wikiUrl": "https://cookierunkingdom.fandom.com/wiki/Traffic_Candy_Cookie",
+      "skill": {
+        "name": "Red Light Enforcement",
+        "cooldown": 13,
+        "description": "Charge-class skill (Steel element). Open the wiki page for the full in-game description and level scaling."
+      },
+      "magicCandy": {
+        "kind": "NONE",
+        "priority": "SKIP",
+        "summary": "",
+        "effects": [],
+        "ingredients": []
+      },
+      "builds": [
+        {
+          "mode": "ARENA",
+          "title": "Arena: 5× Searing Raspberry",
+          "summary": "Wiki-recommended sets: Searing Raspberry / Swift Chocolate.",
+          "toppings": [
+            {
+              "type": "SEARING_RASPBERRY",
+              "count": 5
+            }
+          ],
+          "tart": {
+            "name": "Raspberry Tart",
+            "stat": "ATK"
+          },
+          "substats": [
+            {
+              "stat": "ATK",
+              "min": 12,
+              "priority": 1
+            },
+            {
+              "stat": "COOLDOWN",
+              "min": 25,
+              "priority": 2,
+              "max": 29.5
+            },
+            {
+              "stat": "CRIT",
+              "min": 15,
+              "priority": 3
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "STEEL",
+            "attunements": [
+              "ATK",
+              "COOLDOWN",
+              "CRIT"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        },
+        {
+          "mode": "WORLD_EXPLORATION",
+          "title": "World Exploration",
+          "summary": "Shorter fights — lean into damage where the kit allows.",
+          "toppings": [
+            {
+              "type": "SEARING_RASPBERRY",
+              "count": 5
+            }
+          ],
+          "tart": {
+            "name": "Raspberry Tart",
+            "stat": "ATK"
+          },
+          "substats": [
+            {
+              "stat": "ATK",
+              "min": 25,
+              "priority": 1
+            },
+            {
+              "stat": "COOLDOWN",
+              "min": 15,
+              "priority": 2
+            },
+            {
+              "stat": "CRIT",
+              "min": 15,
+              "priority": 3
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "STEEL",
+            "attunements": [
+              "ATK",
+              "COOLDOWN",
+              "CRIT"
+            ]
+          },
+          "notes": [
+            "Topping sets and stat lines follow the community wiki's recommendation; thresholds are general targets — adjust for your account."
+          ]
+        },
+        {
+          "mode": "GUILD_BOSS",
+          "title": "Guild Boss",
+          "summary": "Long single-target fight: ATK/CRIT with enough cooldown for repeated casts.",
+          "toppings": [
+            {
+              "type": "SEARING_RASPBERRY",
+              "count": 3
+            },
+            {
+              "type": "SWIFT_CHOCOLATE",
+              "count": 2
+            }
+          ],
+          "tart": {
+            "name": "Raspberry Tart",
+            "stat": "ATK"
+          },
+          "substats": [
+            {
+              "stat": "ATK",
+              "min": 20,
+              "priority": 1
+            },
+            {
+              "stat": "CRIT",
+              "min": 20,
+              "priority": 2
+            },
+            {
+              "stat": "COOLDOWN",
+              "min": 20,
+              "priority": 3,
+              "max": 25
+            }
+          ],
+          "beascuit": {
+            "grade": "LEGENDARY",
+            "element": "STEEL",
             "attunements": [
               "ATK",
               "CRIT",
